@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vasadiskó — Music, Production, Mixing, Film &amp; TV</title>
+<meta name="description" content="Vasadiskó provides music, production, mixing, sound for film and television, and DSP audio development.">
+<meta property="og:title" content="Vasadiskó">
+<meta property="og:description" content="Music, production, mixing, film and television, DSP audio development.">
+<meta property="og:url" content="https://vasadisko.com/">
+<meta name="theme-color" content="#fafaf8">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<style>
+  :root {
+    --bg: #fafaf8;
+    --ink: #1c1c1c;
+    --dim: #6b6b6b;
+    --rule: #e2e2de;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { background: var(--bg); color: var(--ink); }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Helvetica, Arial, sans-serif;
+    font-size: 17px; line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 0 28px; }
+
+  header { padding: 72px 0 56px; border-bottom: 1px solid var(--rule); }
+  h1 { font-size: 2.4rem; font-weight: 600; letter-spacing: -.01em; line-height: 1.2; }
+  header p { margin-top: 14px; color: var(--dim); max-width: 52ch; }
+
+  section { padding: 48px 0; border-bottom: 1px solid var(--rule); }
+  h2 {
+    font-size: .78rem; font-weight: 600; letter-spacing: .14em; text-transform: uppercase;
+    color: var(--dim); margin-bottom: 20px;
+  }
+  dl { display: grid; grid-template-columns: 180px 1fr; row-gap: 14px; column-gap: 24px; }
+  dt { font-weight: 600; }
+  dd { color: var(--dim); }
+
+  a { color: var(--ink); text-underline-offset: 3px; text-decoration-thickness: 1px; }
+  a:hover { color: var(--dim); }
+  .email { font-size: 1.15rem; }
+
+  footer { padding: 32px 0 56px; font-size: .85rem; color: var(--dim); }
+
+  @media (max-width: 560px) {
+    header { padding: 48px 0 40px; }
+    h1 { font-size: 2rem; }
+    dl { grid-template-columns: 1fr; row-gap: 4px; }
+    dd { margin-bottom: 14px; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>Vasadiskó</h1>
+    <p>Music, production and mixing, sound for film and television, and DSP audio development.</p>
+  </header>
+
+  <section aria-labelledby="services">
+    <h2 id="services">Services</h2>
+    <dl>
+      <dt>Music</dt>          <dd>Composition, songwriting and original scores.</dd>
+      <dt>Production</dt>     <dd>Record production from first idea to finished master.</dd>
+      <dt>Mixing</dt>         <dd>Stereo mixes and stems for release, broadcast and picture.</dd>
+      <dt>Film &amp; TV</dt>  <dd>Music and sound for film, television and documentary.</dd>
+      <dt>DSP audio</dt>      <dd>Custom audio plugins, instruments and processing tools.</dd>
+    </dl>
+  </section>
+
+  <section aria-labelledby="contact">
+    <h2 id="contact">Contact</h2>
+    <a class="email" href="mailto:vasadiskoslf@gmail.com">vasadiskoslf@gmail.com</a>
+  </section>
+
+  <footer>© <span id="yr">2026</span> Vasadiskó</footer>
+</div>
+<script>document.getElementById('yr').textContent = new Date().getFullYear();</script>
+</body>
+</html>
